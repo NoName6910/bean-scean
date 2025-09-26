@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+h1{
+    color: black;
+}
+h2{
+    color: #603809;
+    font-size: 40px;
+}
+h3{
+    color: black;
+}
+p{
+    color: black;
+}
+ul{
+    display: flex;
+}
+li{
+    color: white;
+    list-style: none;
+    margin-left: 30px;
+}
+.btn{
+    border: none;
+    border-radius: 15px;
+    background-color: #F9C06A;
+    padding: 10px 15px;
+}
+.btn1{
+    border: none;
+    border-radius: 15px;
+    padding: 10px 15px;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0% 0 0%;
+}
+.navbar>.logo>h1{
+    margin-top: -30px;
+    color: white;
+}
+.search{
+    margin-top: -10px
+}
+.header{
+    background-image: url(imgg/coffee_image.png);
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+    padding: 0 5% 0 5%;
+}
+.head{
+    margin-top: 250px;
+}
+.head>h2{
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: white;
+}
+.head>h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+        color: white;
+}
+.head>p{
+    font-size: 25px;
+    margin-bottom: 20px;
+        color: white;
+}
+.header1{
+    display: flex;
+    padding: 100px 5% 0 5%;
+    position: relative;
+}   
+.coffeeva{
+    position: absolute;
+    bottom: -100px;
+    left: 0;
+}
+.header1>.info{
+    width: 50%;
+}
+.header1>.info{
+    margin-top: 50px;
+}
+.header1>.info>h2{
+    margin-bottom: 50px;
+    font-size: 60px;
+}
+.header1>.img{
+    width: 50%;
+    padding-left: 150px;
+}
+.header1>.info>p{
+    margin-bottom: 50px;
+    font-size: 25px;
+}
+.heade2{
+    padding: 100px 5% 0 5%;
+    text-align: center;
+}
+.heade2>.cards{
+    display: flex;
+    justify-content: space-between;
+}
+.heade2>.card{
+    background-color: #F9C06A;
+}
+.heade2>.cards>.card>img,h2,p,h4{
+    margin-bottom: 20px;
+}
+.header3{
+    padding: 150px 5% 20px 5%;
+    text-align: center;
+    position: relative;
+}
+.coffeesdasd{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.header3>.bcards{
+    display: flex;
+    justify-content: space-between;
+}
+.header3 p,h3{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.header4{
+    background-image: url(imgg/Rectangle\ 14.png);
+    height: 70vh;
+    background-size: cover;
+}
+.bean{
+    background-image: url(imgg/coffee_bean\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-color: rgb(96, 56, 9, 0.7);
+    height: 70vh;
+}
+.info321{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 100px;
+}
+.info32{
+    margin-top: 110px;
+    width: 600px;
+}
+.info32>h2{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.info32>p{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+.header5{
+    padding: 150px 5% 0;
+    text-align: center;
+    position: relative;
+}
+.coffeesdas{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.coffeev{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.header5>.info2{
+    width: 1000px;
+    position: relative;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    height: 500px;
+    border: 2px solid sandybrown;
+    background-color: rgb(96, 56, 9,0.4);
+    padding: 100px 5% 10px 5%;
+}
+.header5>.info2>p{
+    font-size: 25px;
+    margin-top: 20px;
+}
+.header5>.info2>h3{
+    margin-top: -15px;
+}
+.info2>.img42{
+    position: absolute;
+    left: 0;
+    top: 180px;
+    margin-left: -50px;
+}
+.info2>.img43{
+    position: absolute;
+    right: 0;
+    top: 180px;
+    margin-right: -50px;
+}
+.info2>.img9{
+    position: absolute;
+    bottom: 0;
+    left: 430px;
+    margin-bottom: -80px;
+}
+.info2>.imggggg{
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    margin-bottom: 10px;
+}
+.header6{
+    background-image: url(imgg/Rectangle\ 14.png);
+    background-size: cover;
+    height: 40vh;
+    color: white;
+}
+.dark{
+    background-color: rgb(68, 40, 8, 0.7);
+    height: 40vh;
+    padding: 100px 5% 0 ;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+.dark>h2{
+    color: white;
+    font-size: 40px;
+}
+.dark>p{
+    color: white;
+    font-size: 25px;
+}
+.dark>.pngwing1{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.dark>.pngwing2{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.form>form>input{
+    padding: 10px;
+    width: 50%;
+    height: 40px;
+    border-radius: 5px 0 0 5px;
+}
+.form>form>.btn{
+    height: 38px;
+    border-radius:  0 5px 5px 0;
+    margin-left: -10px;
+}
+.header7{
+    height: 40vh;
+    background-image: url(imgg/fotter_image\ \(1\).jpg);
+    color: white;
+}
+.foot{
+    width: 400px;
+}
+.block-cards{
+    display: flex;
+    justify-content: space-between;
+}
+.block-card{
+    width: 300px;
+}
+.block-card>h2{
+    color: white;
+}
+.block-card>p{
+    color: white;
+}
+.darkhumor{
+    background-color: rgb(68, 40, 8, 0.9);
+    background-position: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 5% 0 5%;
+    height: 40vh;
+}
+.foot>h1{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+.foot>p{
+    color: white;
+    margin-bottom: 20px;
+}
